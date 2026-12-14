@@ -524,6 +524,28 @@
         <div class="container">
             <h2 class="section-title">Projects</h2>
             <div class="timeline">
+                <div class="timeline-item" id="project-supplier-vetting">
+                    <div class="timeline-header"><h3>Supplier Vetting – Explainable AI for Supplier Assessment</h3><span class="timeline-date">2026</span></div>
+                    <p class="timeline-subtitle">Full-stack web app that vets an industrial supplier from just a name and a country, using public registries, web search and an LLM</p>
+                    <button class="show-more-btn" type="button" aria-expanded="false" onclick="toggleDetails(this)">Show More ▼</button>
+                    <div class="timeline-details" hidden="">
+                        <ul><li>Built a full-stack <strong>FastAPI</strong> + <strong>React</strong> app that cross-checks official business registries (France, Poland, Finland), the EU sanctions list, VIES and the press, then gives the buyer an explained draft decision where every status links to a dated source and an exact quote.</li><li>Design rule “<strong>the LLM extracts, coded rules decide</strong>”: each extracted fact is checked word for word against its source (0.5% rejected). A single-LLM-call baseline gave no official company ID (0/6) and changed its verdict for 2 of 6 suppliers. ~90 s and ~$0.01 per assessment, <strong>201 tests</strong>.</li></ul>
+                        <div class="project-tags"><span class="tag">LLMs</span><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">PostgreSQL</span><span class="tag">pgvector</span><span class="tag">Docker</span></div>
+                        <div class="project-links"><a href="https://github.com/Destivano/supplier-vetting" target="_blank" rel="noopener noreferrer" class="cert-link">View on GitHub →</a></div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" id="project-gdpr-graphrag">
+                    <div class="timeline-header"><h3>GDPR-GraphRAG – Legal Q&amp;A on the GDPR &amp; EU AI Act</h3><span class="timeline-date">2026</span></div>
+                    <p class="timeline-subtitle">Serverless GraphRAG assistant that answers from the official law texts, with a citation after every sentence</p>
+                    <button class="show-more-btn" type="button" aria-expanded="false" onclick="toggleDetails(this)">Show More ▼</button>
+                    <div class="timeline-details" hidden="">
+                        <ul><li>Turned the GDPR and EU AI Act into a <strong>Neo4j</strong> knowledge graph (218 articles, 1,636 chunks, 3,100+ cross-reference and definition links); answers combine vector search with a one-hop <strong>GraphRAG</strong> walk, and the page replays that walk step by step as an interactive graph.</li><li>Every sentence is cited and checked in code: <strong>50/50</strong> benchmark answers with valid citations, 40/40 expected articles retrieved, 10/10 off-topic questions refused. Runs on <strong>AWS Lambda</strong> with an in-Lambda ONNX embedder and an LLM fallback, for ~$0/mo.</li></ul>
+                        <div class="project-tags"><span class="tag">GraphRAG</span><span class="tag">Knowledge Graphs</span><span class="tag">Neo4j</span><span class="tag">AWS Lambda</span><span class="tag">Serverless</span><span class="tag">LLM</span></div>
+                        <div class="project-links"><a href="https://github.com/Destivano/GDPR-GraphRAG" target="_blank" rel="noopener noreferrer" class="cert-link">View on GitHub →</a> <a href="https://destivano.github.io/GDPR-GraphRAG/" target="_blank" rel="noopener noreferrer" class="cert-link">View Live →</a></div>
+                    </div>
+                </div>
+
                 <!-- Project 00: Portfolio with RAG-Powered AI Assistant -->
                 <div class="timeline-item" id="project-portfolio-rag-assistant">
                     <div class="timeline-header">

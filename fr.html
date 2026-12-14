@@ -524,6 +524,28 @@
         <div class="container">
             <h2 class="section-title">Projets</h2>
             <div class="timeline">
+                <div class="timeline-item" id="project-supplier-vetting">
+                    <div class="timeline-header"><h3>Supplier Vetting – IA explicable pour l’évaluation de fournisseurs</h3><span class="timeline-date">2026</span></div>
+                    <p class="timeline-subtitle">Application web full-stack qui évalue un fournisseur industriel à partir de son seul nom et de son pays, avec des registres publics, une recherche web et un LLM</p>
+                    <button class="show-more-btn" type="button" aria-expanded="false" onclick="toggleDetails(this)">Voir plus ▼</button>
+                    <div class="timeline-details" hidden="">
+                        <ul><li>Application <strong>FastAPI</strong> + <strong>React</strong> qui croise les registres officiels d’entreprises (France, Pologne, Finlande), la liste UE des sanctions, VIES et la presse, puis donne à l’acheteur un projet de décision expliqué : chaque statut renvoie à une source datée et à une citation exacte.</li><li>Principe « <strong>le LLM extrait, des règles codées décident</strong> » : chaque fait extrait est vérifié mot pour mot dans sa source (0,5 % rejetés). Un seul appel LLM, en comparaison, ne donnait aucun numéro officiel (0/6) et changeait d’avis pour 2 fournisseurs sur 6. ~90 s et ~0,01 $ par évaluation, <strong>201 tests</strong>.</li></ul>
+                        <div class="project-tags"><span class="tag">LLMs</span><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">PostgreSQL</span><span class="tag">pgvector</span><span class="tag">Docker</span></div>
+                        <div class="project-links"><a href="https://github.com/Destivano/supplier-vetting" target="_blank" rel="noopener noreferrer" class="cert-link">Voir sur GitHub →</a></div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" id="project-gdpr-graphrag">
+                    <div class="timeline-header"><h3>GDPR-GraphRAG – Questions-réponses sur le RGPD &amp; l’AI Act</h3><span class="timeline-date">2026</span></div>
+                    <p class="timeline-subtitle">Assistant GraphRAG serverless qui répond à partir des textes officiels, avec une citation après chaque phrase</p>
+                    <button class="show-more-btn" type="button" aria-expanded="false" onclick="toggleDetails(this)">Voir plus ▼</button>
+                    <div class="timeline-details" hidden="">
+                        <ul><li>Transformation du RGPD et de l’AI Act en knowledge graph <strong>Neo4j</strong> (218 articles, 1 636 chunks, plus de 3 100 liens de renvoi et de définition) ; les réponses combinent recherche vectorielle et parcours <strong>GraphRAG</strong> à un saut, rejoué pas à pas sur la page sous forme de graphe interactif.</li><li>Chaque phrase est citée et vérifiée par le code : <strong>50/50</strong> réponses du benchmark avec des citations valides, 40/40 articles attendus retrouvés, 10/10 questions hors sujet refusées. Déployé sur <strong>AWS Lambda</strong> avec un embedder ONNX intégré et un LLM de secours, pour ~0 $/mois.</li></ul>
+                        <div class="project-tags"><span class="tag">GraphRAG</span><span class="tag">Knowledge Graphs</span><span class="tag">Neo4j</span><span class="tag">AWS Lambda</span><span class="tag">Serverless</span><span class="tag">LLM</span></div>
+                        <div class="project-links"><a href="https://github.com/Destivano/GDPR-GraphRAG" target="_blank" rel="noopener noreferrer" class="cert-link">Voir sur GitHub →</a> <a href="https://destivano.github.io/GDPR-GraphRAG/" target="_blank" rel="noopener noreferrer" class="cert-link">Voir en ligne →</a></div>
+                    </div>
+                </div>
+
                 <!-- Project 00: Portfolio with RAG-Powered AI Assistant -->
                 <div class="timeline-item" id="project-portfolio-rag-assistant">
                     <div class="timeline-header">
